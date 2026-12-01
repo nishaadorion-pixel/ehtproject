@@ -39,3 +39,13 @@ To preview the framework locally, open `index.html` in a browser. The repository
 ## Data note
 
 The telescope coordinates and elevations are currently stored directly in the notebook.
+
+## CLEAN reconstruction
+
+Run `CLEAN.ipynb` from top to bottom after setting `FITS_PATH` to your M87 FITS image.
+The main reconstruction uses a 1% residual-peak cutoff and a 4,000-iteration limit.
+Set `STOPPING_MODE` near the top to `entropy` to replace the percentage cutoff with
+residual-entropy stopping, based on Homan, Roth & Pushkarev (2024):
+https://arxiv.org/abs/2311.05427. The notebook documents its rise/patience adaptation
+and reports whether an entropy maximum was confirmed. The simulation is noiseless.
+Changed code is marked with `UPDATED CODE` comments.
